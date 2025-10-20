@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | [Challenge Name Here]</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      background-color: hsl(234, 40%, 86%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: "Arial" sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .box1 {
+      background-color: hsl(240, 78%, 98%);
+      width: 180px;
+      text-align: center;
+      border-radius: 5px 0 0 5px;
+    }
+
+    .box3 {
+      background-color: hsl(240, 78%, 98%);
+      width: 180px;
+      text-align: center;
+      border-radius: 0 5px 5px 0;
+    }
+
+    .box2 {
+      background: linear-gradient(to left, hsl(238, 63%, 64%), hsl(237, 73%, 79%));
+      width: 190px;
+      height: 280px;
+      color: white;
+      border-radius: 5px;
+      text-align: center;
+    }
+
+    hr {
+      width: 150px;
+    }
+
+    .box2 hr {
+      width: 150px;
+    }
+
+    span {
+      font-size: 10px;
+    }
+
+    button {
+      width: 80%;
+      border-radius: 3px;
+      border: none;
+      height: 20px;
+      background: linear-gradient(to left, hsl(238, 63%, 64%), hsl(237, 73%, 79%));
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    .box2 button {
+      margin-top: 10px;
+      width: 80%;
+      border-radius: 3px;
+      border: none;
+      height: 20px;
+      background: white;
+      color: hsl(237, 73%, 79%);
+    }
+
+    .text {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      line-height: 0;
+      margin-bottom: 20px;
+    }
+
+    .innertext {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .toggle {
+      width: 26px;
+      height: 15px;
+      background-color: hsl(237, 73%, 79%);
+      border-radius: 10px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .toggle::after {
+      content: "";
+      width: 12px;
+      height: 12px;
+      background-color: white;
+      border-radius: 50%;
+      position: absolute;
+      top: 1.5px;
+      right: 1.5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="text">
+      <h1>Our Pricing</h1>
+      <div class="innertext">
+        <p>Annually</p>
+        <div class="toggle"></div>
+        <p>Monthly</p>
+      </div>
+    </div>
+
+
+    <div class="container">
+      <div class="box1">
+        <h5>Basic</h5>
+        <h2>&dollar;19.99</h2>
+        <hr />
+        <span>500 GB Storage</span>
+        <hr />
+        <span>2 Users Allowed</span>
+        <hr />
+        <span>Send up to 3 GB</span>
+        <hr />
+        <button>Learn More</button>
+      </div>
+      <div class="box2">
+        <h5>Professional</h5>
+        <h2>&dollar;24.99</h2>
+        <hr />
+        <span>1 TB Storage</span>
+        <hr />
+        <span>5 Users Allowed</span>
+        <hr />
+        <span>Send up to 10 GB</span>
+        <hr />
+        <button>Learn More</button>
+      </div>
+      <div class="box3">
+        <h5>Master Abeke</h5>
+        <h2>&dollar;39.99</h2>
+        <hr />
+        <span>2 TB Storage</span>
+        <hr />
+        <span>10 Users Allowed</span>
+        <hr />
+        <span>Send up to 20 GB</span>
+        <hr />
+        <button>Learn More</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
